@@ -330,6 +330,9 @@ https://22243.live.streamtheworld.com/MELAKA_FMAAC
 #EXTINF:-1 tvg-id="VFM" group-title="RADIO radio" radio="true" tvg-logo="https://rtmklik.rtm.gov.my/img/radio-sabah-v.8109b1c6.jpg",Sabah VFM
 https://22273.live.streamtheworld.com/SABAH_VFMAAC
 
+#EXTINF:-1 tvg-id="24.7.Dummy.us" group-title="RADIO radio" radio="true" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt-8ZWy2F2UJKNpg42Kq6KiJTyoPlISvYXN4X4J58xz8JGywXnrWOmVX6KgQ&s",Langkawi fm
+https://22253.live.streamtheworld.com/LANGKAWI_FMAAC/HLS/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CNA" tvg-name="CNA Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/CNA_logo.svg/512px-CNA_logo.svg.png" group-title="BERITA",CNA Live
 https://ziqryadam86-collab.github.io/cna-live/cna.m3u8
 
