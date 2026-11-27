@@ -7,26 +7,28 @@ https://ziqryadam86-collab.github.io/Live/pass=860821/user=adamlive/brands=astro
 #EXTINF:-1 tvg-id="8TV" tvg-name="8TV" group-title="ASTRO",8TV
 https://ziqryadam86-collab.github.io/Live/pass=860821/user=adamlive/brands=astro/search=8tv/number=148/index.m3u8
 
-#EXTINF:-1 group-title="ASTRO" tvg-id="8TV" tvg-name="8TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTouyEwKEUcFT3p2wz1ElZpzlM_4UQiK9zNDv6i8IDD3P1AOTjm0BucNXBRXrY&s",8TV
+#EXTINF:-1 group-title="ASTRO" tvg-id="8TV" tvg-name="8TV" tvg-logo="",8TV
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"0cb7980e9d1d8957f9a293ed96342410": "11da1ad368d0cacffe4824b6b35e22b7"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; CPH1819 Build/QP1A.190711.020; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/135.0.7049.99 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.license_key={"0cb7980e9d1d8957f9a293ed96342410":"11da1ad368d0cacffe4824b6b35e22b7"}
+#KODIPROP:inputstream.adaptive.license_key_type=clearkey
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 10; CPH1819 Build/QP1A.190711.020; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/135.0.7049.99 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/911/default_primary.mpd
 
-#EXTM3U
 #EXTINF:-1 tvg-id="TV9" tvg-name="TV9" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3_rxDaa2aWR1kKTf7VTjHDEuRdVL8i_WTs_1TgoPGyMsrJ5g&s" group-title="ASTRO",TV9
 https://api.dani-dev.co.za/v1/stream/tonton/live/tv9
 
-#EXTINF:-1 group-title="ASTRO" tvg-id="TVAlhijrah" tvg-name="TvAlhijrah" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQECkPc3L_txpZrTEmLD9CeEMM7tVdEhXdtoAM-_aZWEP8nImIKJVR_AUQ6Pg&s", Tv Alhijrah
+#EXTINF:-1 group-title="ASTRO" tvg-id="TVAlhijrah" tvg-name="TvAlhijrah" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQECkPc3L_txpZrTEmLD9CeEMM7tVdEhXdtoAM-_aZWEP8nImIKJVR_AUQ6Pg&s",Tv Alhijrah
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"41a42fb5af457501c11bb9b158d5a110": "57a8d6f9e3832887db18ea6071118736"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; CPH1819 Build/QP1A.190711.020; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/135.0.7049.99 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.license_key={"41a42fb5af457501c11bb9b158d5a110":"57a8d6f9e3832887db18ea6071118736"}
+#KODIPROP:inputstream.adaptive.license_key_type=clearkey
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 10; CPH1819 Build/QP1A.190711.020; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/135.0.7049.99 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/1113/default_ott.mpd
 
 #EXTINF:-1 group-title="ASTRO" tvg-id="CartoonNetwork" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1PsSEV7bYt3bP6sVAqAc84Ow3_7rcrNlRa2aBWJ5F30QO-XFwRU8kcmzsPg&s",CartoonNetwork
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a05bebf706408431a390c3f9f40f410:89c5ff9f8e65c7fe966afbd2f9128e5f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; CPH1819 Build/QP1A.190711.020; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/135.0.7049.99 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.license_key={"1a05bebf706408431a390c3f9f40f410":"89c5ff9f8e65c7fe966afbd2f9128e5f"}
+#KODIPROP:inputstream.adaptive.license_key_type=clearkey
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 10; CPH1819 Build/QP1A.190711.020; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/135.0.7049.99 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/509/default_ott.mpd
 
 #EXTINF:-1 tvg-id="NICKELODEON" tvg-name="NICKELODEON" group-title="ASTRO",Nickelodeon
@@ -65,8 +67,7 @@ https://ziqryadam86-collab.github.io/Live/pass=860821/user=adamlive/brands=astro
 
 #EXTINF:-1 group-title="ASTRO" tvg-id="TV3" tvg-name="TV3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_oM5CTfyE07OH0m5CefRxR_EiHZrVQvcqZlujISJ6vfOIANM&s",TV3
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"3bc3f0e518aed92e80a98118e5bc2c10": "5fce364fbc4499856597b19a96f44648"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; CPH1819 Build/QP1A.190711.020; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/135.0.7049.99 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.license_key={"3bc3f0e518aed92e80a98118e5bc2c10":"5fce364fbc4499856597b19a96f44648"}
 https://linearjitp-playback.astro.com.my/dash-wv/linear/809/default_primary.mpd
 
 #EXTINF:-1 tvg-id="TV1" tvg-name="TV1" group-title="ASTRO",Tv1 (Master) auto resolution 
